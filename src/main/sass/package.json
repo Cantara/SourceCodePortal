@@ -27,6 +27,6 @@
   "devDependencies": {
     "vite": "^6.0.7",
     "sass": "^1.83.3",
-    "vite-plugin-static-copy": "^2.2.0"
+    "vite-plugin-static-copy": "^4.0.0"
   }
 }
